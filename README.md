@@ -55,3 +55,7 @@ Never commit real database passwords, JWT secrets, payment credentials, email cr
 ## Recommended next milestone
 
 Publish an implemented-versus-provider-dependent feature matrix and qualify one complete sale from product scan through payment, inventory decrement, receipt, reporting, and failure recovery.
+
+## Detailed project documentation
+
+The [**Project Handbook**](docs/PROJECT_HANDBOOK.md) explains this repository individually: product objectives, user journeys, code and technology, current implementation scope, risks, local development, quality gates, and the next engineering milestones. Statements about planned features do not imply release acceptance.
